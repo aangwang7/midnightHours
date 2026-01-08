@@ -79,11 +79,17 @@
     padding: 12px;
     margin: 6px;
     background-color: #e2e4ef;
+    border-left: 8px solid transparent;
+    border-radius: 4px;
 }
 
-.task i{
+.task icon{
     float: right;
     margin-left: 24px;
+    background-color: transparent;
+}
+
+.task span{
     background-color: transparent;
 }
 
