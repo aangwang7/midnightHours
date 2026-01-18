@@ -93,6 +93,61 @@
     background-color: transparent;
 }
 
+.audio{
+    margin: 30px;
+    width: 100%;
+}
+
+.audio p{
+    font-size: 16px;
+    padding-right: 6px;
+}
+
+.audio button{
+    height: 12px;
+    width: 12px;
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    background-size: 12px;
+}
+
+.audio span{
+    align-items: center;
+    display: flex;
+    margin: 12px;
+}
+
+.volume-control{
+    background-image: url(https://img.icons8.com/material-rounded/24/000000/no-audio--v2.png);
+    background-size: 18px;
+    height: 18px;
+    width: 18px;
+    display: flex;
+    margin-right: 6px;
+}
+
+.vol-control{
+    -webkit-appearance: none;
+    width: 240px;
+    height: 3px;
+    border-radius: 6px;
+    background: #333333;
+    position: relative;
+    display: flex;
+    outline: none;
+    cursor: pointer;
+}
+
+.vol-control::-webkit-slider-thumb{
+    -webkit-appearance: none;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #3e456c;
+    cursor: pointer;
+}
+
 a{
     text-decoration: none;
 }

@@ -79,3 +79,16 @@ function loadTasks() {
     const saved = JSON.parse(localStorage.getItem("myTasks") || "[]");
     saved.forEach(t => addTask(t.text, t.color, t.completed))
 }
+
+function playSound(id){
+    const audio = document.getElementById(id);
+    const button = document.getElementById(`play-${id}`);
+
+    if(audio.paused){
+        audio.play();
+        button.style.backgroundImage = "url('https://img.icons8.com/android/24/000000/pause.png')";
+    } else {
+        audio.pause();
+        button.style.backgroundImage = "url('https://img.icons8.com/android/24/000000/play.png')";
+    }
+}
