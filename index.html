@@ -12,102 +12,105 @@
 <body>
     <section class="header"></section>
     <section class="content">
-        <div class="left">
-            <div class="intro-textbox">
-                <h1>midnight hours</h1>
-                <p>dreaming big and doing bigger</p>
+        <div class="main-container">
+            <div class="left">
+                <div class="intro-textbox">
+                    <h1>midnight hours</h1>
+                    <p>dreaming big and doing bigger</p>
+                </div>
+                <div class="todo-list">
+                    <input type="text" class="input-tasks" placeholder="Add a task">
+                    <input type="color" class="task-color-picker" value="#FFFFFF">
+                </div>
+                <div class="not-completed-tasks">
+                    <h2>Not Completed</h2>
+                </div>
+                <div class="completed-tasks">
+                    <h2>Completed</h2>
+                </div>
             </div>
-            <div class="todo-list">
-                <input type="text" class="input-tasks" placeholder="Add a task">
-                <input type="color" class="task-color-picker" value="#FFFFFF">
+            <div class="middle">
+                    <img src="cozy_room.gif" alt="Cozy Room Gif" class="gif">
             </div>
-            <div class="not-completed-tasks">
-                <h2>Not Completed</h2>
-            </div>
-            <div class="completed-tasks">
-                <h2>Completed</h2>
-            </div>
-        </div>
-        <div class="middle"></div>
-            <!-- picture/motivational quote? -->
-        <div class="right">
-            <div class="play audio">
-                <span>
-                    <p>Sunny Day</p>
-                    <button id="play-0" onclick="playSound(0)" style="background-image: url('https://img.icons8.com/android/24/000000/play.png');"></button>
-                </span>
-                <audio loop id="0">
-                    <source src="nature_audio.mp3" type="audio/mpeg">
-                </audio>
-                <span>
-                    <div class="volume-control" id="vol"></div>
-                    <input type="range" onchange="changeVolume(0, this.value)" min="0" max="1" step="0.05" value="0.75" class="vol-control">
-                </span>
-            </div>
-            <div class="play audio">
-                <span>
-                    <p>Rainy Day</p>
-                    <button id="play-1" onclick="playSound(1)" style="background-image: url('https://img.icons8.com/android/24/000000/play.png');"></button>
-                </span>
-                <audio loop id="1">
-                    <source src="rain_audio.mp3" type="audio/mpeg">
-                </audio>
-                <span>
-                    <div class="volume-control" id="vol"></div>
-                    <input type="range" onchange="changeVolume(0, this.value)" min="0" max="1" step="0.05" value="0.75" class="vol-control">
-                </span>
-            </div>
-            <div class="play audio">
-                <span>
-                    <p>Reading</p>
-                    <button id="play-2" onclick="playSound(2)" style="background-image: url('https://img.icons8.com/android/24/000000/play.png');"></button>
-                </span>
-                <audio loop id="2">
-                    <source src="reading_audio.mp3" type="audio/mpeg">
-                </audio>
-                <span>
-                    <div class="volume-control" id="vol"></div>
-                    <input type="range" onchange="changeVolume(0, this.value)" min="0" max="1" step="0.05" value="0.75" class="vol-control">
-                </span>
-            </div>
-            <div class="play audio">
-                <span>
-                    <p>Writing</p>
-                    <button id="play-3" onclick="playSound(3)" style="background-image: url('https://img.icons8.com/android/24/000000/play.png');"></button>
-                </span>
-                <audio loop id="3">
-                    <source src="writing_audio.mp3" type="audio/mpeg">
-                </audio>
-                <span>
-                    <div class="volume-control" id="vol"></div>
-                    <input type="range" onchange="changeVolume(0, this.value)" min="0" max="1" step="0.05" value="0.75" class="vol-control">
-                </span>
-            </div>
-            <div class="play audio">
-                <span>
-                    <p>Typing</p>
-                    <button id="play-4" onclick="playSound(4)" style="background-image: url('https://img.icons8.com/android/24/000000/play.png');"></button>
-                </span>
-                <audio loop id="4">
-                    <source src="typing_audio.mp3" type="audio/mpeg">
-                </audio>
-                <span>
-                    <div class="volume-control" id="vol"></div>
-                    <input type="range" onchange="changeVolume(0, this.value)" min="0" max="1" step="0.05" value="0.75" class="vol-control">
-                </span>
-            </div>
-            <div class="play audio">
-                <span>
-                    <p>Fireplace</p>
-                    <button id="play-5" onclick="playSound(5)" style="background-image: url('https://img.icons8.com/android/24/000000/play.png');"></button>
-                </span>
-                <audio loop id="5">
-                    <source src="fireplace_audio.mp3" type="audio/mpeg">
-                </audio>
-                <span>
-                    <div class="volume-control" id="vol"></div>
-                    <input type="range" onchange="changeVolume(0, this.value)" min="0" max="1" step="0.05" value="0.75" class="vol-control">
-                </span>
+            <div class="right">
+                <div class="play audio">
+                    <span>
+                        <p>Sunny Day</p>
+                        <button id="play-0" onclick="playSound(0)" style="background-image: url('https://img.icons8.com/android/24/000000/play.png');"></button>
+                    </span>
+                    <audio loop id="0">
+                        <source src="nature_audio.mp3" type="audio/mpeg">
+                    </audio>
+                    <span>
+                        <div class="volume-control" id="vol"></div>
+                        <input type="range" onchange="changeVolume(0, this.value)" min="0" max="1" step="0.05" value="0.75" class="vol-control">
+                    </span>
+                </div>
+                <div class="play audio">
+                    <span>
+                        <p>Rainy Day</p>
+                        <button id="play-1" onclick="playSound(1)" style="background-image: url('https://img.icons8.com/android/24/000000/play.png');"></button>
+                    </span>
+                    <audio loop id="1">
+                        <source src="rain_audio.mp3" type="audio/mpeg">
+                    </audio>
+                    <span>
+                        <div class="volume-control" id="vol"></div>
+                        <input type="range" onchange="changeVolume(0, this.value)" min="0" max="1" step="0.05" value="0.75" class="vol-control">
+                    </span>
+                </div>
+                <div class="play audio">
+                    <span>
+                        <p>Reading</p>
+                        <button id="play-2" onclick="playSound(2)" style="background-image: url('https://img.icons8.com/android/24/000000/play.png');"></button>
+                    </span>
+                    <audio loop id="2">
+                        <source src="reading_audio.mp3" type="audio/mpeg">
+                    </audio>
+                    <span>
+                        <div class="volume-control" id="vol"></div>
+                        <input type="range" onchange="changeVolume(0, this.value)" min="0" max="1" step="0.05" value="0.75" class="vol-control">
+                    </span>
+                </div>
+                <div class="play audio">
+                    <span>
+                        <p>Writing</p>
+                        <button id="play-3" onclick="playSound(3)" style="background-image: url('https://img.icons8.com/android/24/000000/play.png');"></button>
+                    </span>
+                    <audio loop id="3">
+                        <source src="writing_audio.mp3" type="audio/mpeg">
+                    </audio>
+                    <span>
+                        <div class="volume-control" id="vol"></div>
+                        <input type="range" onchange="changeVolume(0, this.value)" min="0" max="1" step="0.05" value="0.75" class="vol-control">
+                    </span>
+                </div>
+                <div class="play audio">
+                    <span>
+                        <p>Typing</p>
+                        <button id="play-4" onclick="playSound(4)" style="background-image: url('https://img.icons8.com/android/24/000000/play.png');"></button>
+                    </span>
+                    <audio loop id="4">
+                        <source src="typing_audio.mp3" type="audio/mpeg">
+                    </audio>
+                    <span>
+                        <div class="volume-control" id="vol"></div>
+                        <input type="range" onchange="changeVolume(0, this.value)" min="0" max="1" step="0.05" value="0.75" class="vol-control">
+                    </span>
+                </div>
+                <div class="play audio">
+                    <span>
+                        <p>Fireplace</p>
+                        <button id="play-5" onclick="playSound(5)" style="background-image: url('https://img.icons8.com/android/24/000000/play.png');"></button>
+                    </span>
+                    <audio loop id="5">
+                        <source src="fireplace_audio.mp3" type="audio/mpeg">
+                    </audio>
+                    <span>
+                        <div class="volume-control" id="vol"></div>
+                        <input type="range" onchange="changeVolume(0, this.value)" min="0" max="1" step="0.05" value="0.75" class="vol-control">
+                    </span>
+                </div>
             </div>
         </div>
     </section>
